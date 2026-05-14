@@ -30,6 +30,10 @@ app.post('/api/sensor-data', (req, res) => {
     res.status(200).json({ success: true, message: "Data processed successfully" });
 });
 
+app.get('/api/sensor-data', (req, res) => {
+    res.json(sensorDataStore);
+});
+
 app.get('/api/data', (req, res) => {
     res.json(sensorDataStore);
 });
